@@ -25,13 +25,4 @@ A modern, interactive travel and fleet booking web application built for **Ayily
 
 ```bash
 # Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-
-# Navigate into the project directory
-cd <repo-name>
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
+git clone https://github.com/krishnaRaj302/Ayilyam_tours_and_travels.git
