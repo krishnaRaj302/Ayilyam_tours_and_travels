@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #0B2B1C;
+  --color-forest-dark: #123D29;
+  --color-cream: #F8F5EF;
+  --color-pure-white: #FFFFFF;
+  --color-gold: #C6A15B;
+  --color-gold-light: #DFC082;
+  --color-charcoal: #171A18;
+
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", "Manrope", system-ui, -apple-system, sans-serif;
+  --font-manrope: "Manrope", "DM Sans", system-ui, sans-serif;
+  --font-script: "Pinyon Script", cursive;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #F8F5EF;
+    color: #171A18;
+    font-family: "DM Sans", "Manrope", system-ui, sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #F8F5EF;
+    color: #171A18;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+/* Custom editorial utilities */
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-script {
+  font-family: "Pinyon Script", cursive;
+}
+
+.font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.font-manrope {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Subtle paper grain overlay for art-directed editorial warmth */
+.editorial-grain {
+  background-image: radial-gradient(rgba(11, 43, 28, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Curved Kerala road contour pattern */
+.road-contour {
+  background-image: radial-gradient(circle at 20% 20%, rgba(198, 161, 91, 0.08), transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(11, 43, 28, 0.06), transparent 60%);
+}
+
+/* Hide scrollbars inside horizontal mobile galleries while keeping scroll accessible */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Word reveal clip helper */
+.reveal-clip {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+}
+
+/* Infinite smooth travel gallery reel animations */
+@keyframes gallery-marquee-left {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes gallery-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+/* Custom selection and focus accessibility */
+:focus-visible {
+  outline: 2px solid #C6A15B;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
