@@ -18,7 +18,12 @@
 }
 
 @layer base {
+  :root {
+    color-scheme: light only;
+  }
+
   html {
+    color-scheme: light only;
     background-color: #F8F5EF;
     color: #171A18;
     font-family: "DM Sans", "Manrope", system-ui, sans-serif;
@@ -26,6 +31,7 @@
   }
 
   body {
+    color-scheme: light only;
     overflow-x: clip;
     background-color: #F8F5EF;
     color: #171A18;
