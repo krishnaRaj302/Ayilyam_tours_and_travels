@@ -9,6 +9,7 @@ import { FleetSection } from './components/FleetSection';
 import { WhyChooseSection } from './components/WhyChooseSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
 import { BookingBanner } from './components/BookingBanner';
+import { TourMapSection } from './components/TourMapSection';
 import { Footer } from './components/Footer';
 import { FleetModal } from './components/Modals';
 import { LanguageProvider } from './context/LanguageContext';
@@ -82,6 +83,7 @@ export function App() {
           <WhyChooseSection />
           <BookingBanner externalDestination={prefillDestination} />
           <TestimonialsSection />
+          <TourMapSection onSelectDestination={handleSelectPackageDestination} />
         </main>
 
         <Footer onNavigate={handleNavigate} />

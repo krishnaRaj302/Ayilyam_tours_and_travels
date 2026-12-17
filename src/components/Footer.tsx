@@ -10,6 +10,7 @@ import {
   ArrowUpRight,
   ArrowUp,
   Navigation,
+  Linkedin,
 } from 'lucide-react';
 import { AyilyamLogo } from './AyilyamLogo';
 import { BRANCH_OFFICES, COMPANY_INFO, WHATSAPP_MESSAGES, getWhatsAppUrl } from '../config/contact';
@@ -285,9 +286,43 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
         </div>
 
-        {/* Bottom Copyright Row + Animated Back-to-Top Pill */}
-        <div className="footer-bottom-bar mt-8 flex flex-col items-center justify-between gap-4 text-xs text-[#F8F5EF]/60 sm:flex-row">
-          <p>© {year} AYILYAM Tours &amp; Travels, Calicut, Kerala. All rights reserved.</p>
+        {/* Bottom Copyright Row + Developer Credit & Back-to-Top Pill */}
+        <div className="footer-bottom-bar mt-8 flex flex-col items-center justify-between gap-4 text-xs text-[#F8F5EF]/60 lg:flex-row">
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+            <p>© {year} AYILYAM Tours &amp; Travels, Calicut, Kerala. All rights reserved.</p>
+            <span className="hidden h-3 w-[1px] bg-white/15 sm:inline-block" />
+            <div className="inline-flex flex-wrap items-center justify-center gap-2.5">
+              <span className="text-[#F8F5EF]/65 whitespace-nowrap">
+                Developed by <span className="font-semibold text-[#DFC082]">Krishnaraj</span>
+              </span>
+              <span className="inline-flex items-center gap-1.5 shrink-0">
+                <motion.a
+                  href="https://www.linkedin.com/in/krishna-raj-416676274"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={prefersReduced ? undefined : { y: -1.5, scale: 1.03 }}
+                  whileTap={prefersReduced ? undefined : { scale: 0.97 }}
+                  aria-label="Krishnaraj on LinkedIn"
+                  className="inline-flex items-center gap-1 rounded-full border border-[#C6A15B]/40 bg-[#082216] px-2.5 py-1 text-[10px] font-manrope font-semibold text-[#DFC082] transition hover:border-[#C6A15B] hover:bg-[#C6A15B] hover:text-[#0B2B1C]"
+                >
+                  <Linkedin className="h-3 w-3" />
+                  <span>LinkedIn</span>
+                </motion.a>
+                <motion.a
+                  href="https://www.instagram.com/k.risshh?dmpr=bWR2cWhva2NyZHl1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={prefersReduced ? undefined : { y: -1.5, scale: 1.03 }}
+                  whileTap={prefersReduced ? undefined : { scale: 0.97 }}
+                  aria-label="Krishnaraj on Instagram"
+                  className="inline-flex items-center gap-1 rounded-full border border-[#C6A15B]/40 bg-[#082216] px-2.5 py-1 text-[10px] font-manrope font-semibold text-[#DFC082] transition hover:border-[#C6A15B] hover:bg-[#C6A15B] hover:text-[#0B2B1C]"
+                >
+                  <Instagram className="h-3 w-3" />
+                  <span>@k.risshh</span>
+                </motion.a>
+              </span>
+            </div>
+          </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <p className="font-manrope uppercase tracking-[0.16em] text-[#C6A15B]/85">

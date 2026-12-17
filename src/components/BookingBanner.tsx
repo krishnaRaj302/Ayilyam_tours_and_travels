@@ -829,12 +829,12 @@ export const BookingBanner: React.FC<BookingBannerProps> = ({ externalDestinatio
                         prefersReduced
                           ? undefined
                           : {
-                              boxShadow: [
-                                '0 0 12px rgba(198,161,91,0.2)',
-                                '0 0 22px rgba(198,161,91,0.45)',
-                                '0 0 12px rgba(198,161,91,0.2)',
-                              ],
-                            }
+                            boxShadow: [
+                              '0 0 12px rgba(198,161,91,0.2)',
+                              '0 0 22px rgba(198,161,91,0.45)',
+                              '0 0 12px rgba(198,161,91,0.2)',
+                            ],
+                          }
                       }
                       transition={{ duration: 3.4, repeat: Infinity, ease: 'easeInOut' }}
                       className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C6A15B]/85 bg-[#151715] p-0.5"
